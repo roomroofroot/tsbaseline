@@ -5,7 +5,7 @@
 *[@aniruddh-balaji](https://github.com/aniruddh-balaji), [@roomroofroot](https://github.com/roomroofroot)*
 
 - baseline tracking on a mutual-capacitance sensor model (3x3 electrode grid)
-- non-ideality of slow temperature drift (leading to drift in capacitance factor) modeled and corrected using filters
+- non-ideality of slow temperature drift (leading to drift in capacitance factor) modeled and corrected
 
 ---
 
